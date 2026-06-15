@@ -1,0 +1,12 @@
+[09-Dec-2025 22:46:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function base_url() in /home/poth8892/public_html/assets/act.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/poth8892/public_html/assets/act.php on line 13
+[12-Dec-2025 20:53:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function base_url() in /home/poth8892/public_html/assets/act.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/poth8892/public_html/assets/act.php on line 13
+[24-Dec-2025 08:21:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function base_url() in /home/poth8892/public_html/assets/act.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/poth8892/public_html/assets/act.php on line 13

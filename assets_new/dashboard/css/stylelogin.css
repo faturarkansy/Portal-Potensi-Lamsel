@@ -1,0 +1,232 @@
+body {
+	font-family: "Fredoka", sans-serif;
+	background-color: #4d84e2;
+	height: 100vh;
+	color: white;
+}
+
+.isi {
+	height: 90vh;
+}
+
+.login h3 {
+	font-weight: 500;
+	font-size: 50px;
+}
+
+.login mb-4 {
+	font-weight: 300;
+	text-align: justify;
+}
+
+.data {
+	font-weight: 300;
+}
+
+.navbar {
+	padding-top: 2vh;
+}
+
+.navbar .navbar-brand {
+	font-weight: 200;
+	font-size: 20px;
+}
+
+.navbar .btn-outline-success {
+	border-color: white;
+	color: white;
+}
+
+.navbar .btn-outline-success:hover {
+	border-color: white;
+	background-color: #ffff;
+	color: #4d84e2;
+}
+
+.img-fluid {
+	height: 80vh;
+}
+
+.sistem {
+	color: white;
+	font-size: 1rem;
+	font-weight: 100;
+}
+
+.rincian {
+	color: white;
+	font-weight: 100;
+}
+
+.btn-outline-secondary {
+	border-color: white;
+	background-color: transparent;
+	color: white;
+}
+
+.btn-outline-secondary:hover {
+	border-color: #4d84e2;
+	background-color: white;
+	color: #4d84e2;
+}
+
+.social-text {
+	padding: 0.2rem 0;
+	font-size: 1rem;
+}
+
+.social-icon {
+	height: 20px;
+	width: 20px;
+	border: 1px solid rgb(255, 255, 255);
+	margin: 0 0.2rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	/*membuat seluruh item berada di tengah */
+	text-decoration: none;
+	color: rgb(255, 255, 255);
+	font-size: 0.5rem;
+	border-radius: 50%;
+	/* membuat lingkaran */
+	transition: 0.3s;
+}
+
+.social-icon:hover {
+	color: #000000;
+	border-color: #000000;
+}
+
+.form-input {
+	margin-top: 100px;
+}
+
+.footer {
+	flex: 0 2 auto;
+}
+
+@media (min-width: 460px) {
+	.sistem {
+		color: white;
+		font-size: 4rem;
+		font-weight: 800;
+	}
+}
+
+/* ini */
+
+.send-button {
+	background: transparent;
+	width: 100%;
+	font-weight: 600;
+	color: #fff;
+	padding: 8px 25px;
+	border-color: white;
+	font-weight: 200;
+	font-family: "Fredoka", sans-serif;
+}
+
+.send-button:hover {
+	background: white;
+	width: 100%;
+	font-weight: 600;
+	color: #4d84e2;
+	padding: 8px 25px;
+	border-color: white;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+.g-button {
+	color: #fff !important;
+	border: 1px solid #ea4335;
+	background: #ea4335 !important;
+	width: 100%;
+	font-weight: 600;
+	color: #fff;
+	padding: 8px 25px;
+	font-weight: 200;
+	font-family: "Fredoka", sans-serif;
+}
+
+.r-button {
+	padding-top: 10px;
+	color: #fff !important;
+	border: 1px solid #0ecee7;
+	background: #0ecee7 !important;
+	width: 100%;
+	font-weight: 600;
+	color: #fff;
+	padding: 8px 25px;
+	font-weight: 200;
+	font-family: "Fredoka", sans-serif;
+}
+
+.my-input {
+	box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+	cursor: text;
+	padding: 8px 10px;
+	transition: border 0.1s linear;
+}
+
+.header-title {
+	margin: 5rem 0;
+}
+
+h1 {
+	font-size: 31px;
+	line-height: 40px;
+	font-weight: 600;
+	color: #4c5357;
+}
+
+h2 {
+	color: #5e8396;
+	font-size: 21px;
+	line-height: 32px;
+	font-weight: 400;
+}
+
+.login-or {
+	position: relative;
+	color: white;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+.span-or {
+	display: block;
+	position: absolute;
+	left: 50%;
+	top: -2px;
+	margin-left: -25px;
+	background-color: #4d84e2;
+	width: 50px;
+	text-align: center;
+}
+
+.hr-or {
+	height: 1px;
+	margin-top: 0px !important;
+	margin-bottom: 0px !important;
+}
+
+@media screen and (max-width: 480px) {
+	h1 {
+		font-size: 26px;
+	}
+
+	h2 {
+		font-size: 20px;
+	}
+}
+
+.small {
+	color: white;
+}

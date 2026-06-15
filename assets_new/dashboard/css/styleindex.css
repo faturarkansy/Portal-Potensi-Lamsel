@@ -1,0 +1,95 @@
+body {
+	font-family: "Fredoka", sans-serif;
+	background-color: #4d84e2;
+	height: 100vh;
+}
+
+.isi {
+	height: 90vh;
+}
+
+.navbar {
+	padding-top: 2vh;
+}
+
+.navbar .navbar-brand {
+	font-weight: 200;
+	font-size: 20px;
+}
+
+.navbar .btn-outline-success {
+	border-color: white;
+	color: white;
+}
+
+.navbar .btn-outline-success:hover {
+	border-color: white;
+	background-color: #ffff;
+	color: #4d84e2;
+}
+
+.img-fluid {
+	height: 80vh;
+}
+
+.sistem {
+	color: white;
+	font-size: 1rem;
+	font-weight: 100;
+}
+
+.rincian {
+	color: white;
+	font-weight: 100;
+}
+
+.btn-outline-secondary {
+	border-color: white;
+	background-color: transparent;
+	color: white;
+}
+
+.btn-outline-secondary:hover {
+	border-color: #4d84e2;
+	background-color: white;
+	color: #4d84e2;
+}
+
+.social-text {
+	padding: 0.2rem 0;
+	font-size: 1rem;
+}
+
+.social-icon {
+	height: 20px;
+	width: 20px;
+	border: 1px solid rgb(255, 255, 255);
+	margin: 0 0.2rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	/*membuat seluruh item berada di tengah */
+	text-decoration: none;
+	color: rgb(255, 255, 255);
+	font-size: 0.5rem;
+	border-radius: 50%;
+	/* membuat lingkaran */
+	transition: 0.3s;
+}
+
+.social-icon:hover {
+	color: #000000;
+	border-color: #000000;
+}
+
+.footer {
+	flex: 0 2 auto;
+}
+
+@media (min-width: 460px) {
+	.sistem {
+		color: white;
+		font-size: 4rem;
+		font-weight: 800;
+	}
+}

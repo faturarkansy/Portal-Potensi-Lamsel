@@ -1,0 +1,37 @@
+# Logs & Errors
+/error_log
+/*error_log
+/application/logs/*
+!/application/logs/index.html
+
+# CodeIgniter Cache
+/application/cache/*
+!/application/cache/index.html
+
+# Vendor (Composer dependencies)
+# Catatan: Lebih baik di-ignore jika Anda bisa menjalankan 'composer install' di lokal/hosting tujuan.
+/vendor/
+
+# System Folder
+# Seringkali di-ignore jika menggunakan core CI yang standar. 
+# Jika ada perubahan core di dalamnya, hapus baris di bawah ini.
+/system/
+
+# Server/cPanel specific files
+.well-known/
+cgi-bin/
+.ftpquota
+
+# Environment & Config local (Opsional - aktifkan jika config database Anda berbeda tiap dev)
+# /application/config/development/
+# /application/config/testing/
+
+# IDE & OS Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
